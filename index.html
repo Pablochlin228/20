@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <img src="./photo/l11-removebg-preview.png" alt="">
+
+
+    <script type="text/babel">
+
+        function MyHeader() {
+
+            const myStyleForHeader = {
+                width: '100%',
+                display: 'flex',
+                flexDirection: 'row',
+                justifyContent: 'space-between',
+                backgroundColor: '#C3DCF0',
+                padding: '14px'
+            }
+
+            const myLogo = {
+                width: '10%',
+            }
+
+            const myMenu = {
+                marginRight: '4%',
+                padding: '10px'
+            }
+
+            const myA = {
+                textDecoration: 'none',
+                marginLeft: '8px',
+                fontSize: "20px"
+            }
+
+            const myTitle = {
+                textAlign: 'center',
+            }
+            return <header style={myStyleForHeader}>
+                <img src="./photo/l11-removebg-preview.png" alt="logo" style={myLogo}></img>
+                <h1 style={myTitle}>Gaming Time</h1>
+                <div style={myMenu}>
+                    <a href="" style={myA}>Main</a>
+                    <a href="" style={myA}>Discounts</a>
+                    <a href="" style={myA}>Contacts</a>
+                </div>
+            </header>
+        }
+
+        function MyList() {
+
+            const myListBlock = {
+                borderRight: '1px solid #C3DCF0',
+                width: '25%',
+                backgroundColor: 'yellow',
+                textAlign: 'center'
+            }
+
+            const myLi = {
+                textDecoration: 'none'
+            }
+
+            return <div style={myListBlock}>
+                <h2>Catalog</h2>
+                <ul>
+                    <li><a href="">New Games</a></li>
+                    <li><a href="">Popular Games</a></li>
+                    <li><a href="">Adventurous Games</a></li>
+                    <li><a href="">Horror Games</a></li>
+                    <li><a href="">Online Games</a></li>
+                </ul>
+            </div>
+        }
+
+        let div = document.getElementsByTagName("body")[0];
+        const root = ReactDOM.createRoot(div);
+        root.render(
+            <>
+                <MyHeader />
+                <MyList />
+            </>
+        )
+
+    </script>
+
+</body>
+
+</html>
